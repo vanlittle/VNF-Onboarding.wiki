@@ -199,3 +199,78 @@ if he wants to.
 7. Generate Page
 a.This page has a download button. Pressing this button would generate blueprint package and same will be downloaded locally. 
 b. There is a checkbox for git upload. Checking it will upload blueprint package to Git repository "https://github.com/vanlittle/VNF-Blueprint-Library"
+ To Create another blueprint , user will have to generate another flow by Clicking on "Crete New" Button.
+
+# Architecture and Code Structure
+
+## Architecture:
+
+VNF Onboarding tool has three major components. 
+
+**Frontend** : This is a Client side component written in angularjs. It serves wizard to the user in the browser. User is supposed to 
+navigate through this wizard to provide relevant inputs for blueprint that describes VNF. Once all the mandatory and relevant
+optional inputs are provided , frontend generates a data in the form of key/value pairs(json) which is sent across to backend
+as HTTP POST request payload. 
+Apart from facilitating, blueprint generation Frontend also provides Authentication and User Signup. Backend and Database 
+component also come into play for "Authentication" and "User SignUp" . Frontend runs on port 3000.
+
+**Backend**: This is a Web App writtn in Python Flask which is micro web framework. It handles various routes on which Frontend sends HTTP POST request and takes
+appropriate action.Flask is micro web framework. Inputs in the form of HTTP request are forwarded to buisness logic which processes  
+inputs and generates the template. Logic to render template and generate blueprint is part of generate_blueprint.py.
+Backend uses Jinja2 templating to render templates. 
+Right now backend handles following requests
+  a. Authentication
+  b. User Signup
+  c. Upload Files
+  d. Generate blueprint
+
+**Database**: This is a postgres server. Database interfaces with application through module database.py. It is written using psycopg2 python package.As a part of user signup processing it creates a database, Schema and Table and perform Insert op. For authentication it queries the database. It refers to database.ini for configuration.
+
+
+
+## Code Structure
+
+### 1. Backend
+
+  i. Comprises a web service written in Flask micro web framework. (mwc-nfv-hackathon/backend/backend.py)
+
+  ii. Logic to process frontend inputs and generate blueprints (mwc-nfv-hackathon/backend/generate_blueprint.py)
+
+  iii. Database interaction for authentication and signup processing ( mwc-nfv-hackathon/backend/database.py)
+
+  iv. Module that handles Configuration processing (mwc-nfv-hackathon/backend/config.py)
+
+  v. Configuration File for database (mwc-nfv-hackathon/backend/database.ini)
+
+  vi. Shell script that handles git_upload (mwc-nfv-hackathon/backend/git_upload.sh)
+
+  vii. Configuration script that sets variables necessary for git upload (mwc-nfv-hackathon/backend/config.sh)
+
+  viii. jinja templates to be rendered for blueprint generation (mwc-nfv-hackathon/templates/)
+
+
+### 2. Frontend
+   Frontend code is in wizards folder (mwc-nfv-hackathon/wizard)
+   Within wizard application  code is in "src/app" directory which is organized in following way
+
+  
+   i. src/app/templates  -  this has all the html files.
+
+   ii. src/app/components -  this has the controllers for html templates. These are javascript files and 
+                         named  as "name_component.js"
+
+   iii. src/app/services   -  services for operations that are shared across app.
+
+   iv. src/index.html -  handles loading of entire application in the form of "Config Package". 
+
+   v. src/indes.js   -  It includes all components and services and is referred by index.html to load application.
+
+   vi. src/routes.js  -  This Java script file handles routing of application.
+
+   vii. src/index.scss -  This is a css file for application . And controls web content formatting.
+
+   viii. src/app/assets -  This folder includes all the third party images /logos that application needs.
+
+   ix. src/app/config -   includes tooltips and other stuff that is referred by UI . 
+ 
+  
