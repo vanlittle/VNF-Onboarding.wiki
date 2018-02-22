@@ -1,3 +1,201 @@
 **# Welcome to the VNF-Onboarding wiki!**
 
 One of the greatest barriers to adoption of NFV today is the ability to bring in the functionality of various Virtualized Network Functions (VNFs) in to the NFV architecture.  
+
+
+
+# Pre-requisites:
+  1.  System/VM with Ubuntu 16.04 
+  2.  nodejs (4.8.7 – preferred) and npm (5.6.0 – preferred) are installed on the Ubuntu machine
+
+
+# VNF Onboarding Tool Installation Steps
+
+
+## A. Download latest code base
+1. On a Linux system make a directory
+         e.g. mkdir vnf_onboardding
+2. Navigate to that directory
+3. Execute command ‘git init’
+4. Execute command "git clone https://github.com/vanlittle/UploadBlueprints.git"
+5. Change directory to "VNF-Onboarding/" . Latest code should be available in "Gen\ 3"
+6. Copy "Gen\ 3" contents to a directory where application will be deployed.
+
+## B. Run “npm install” from “mwc-nfv-hackathon/wizard”
+1. In case of problems you can try:
+
+	  `nodejs node_modules/node-sass/scripts/install.js`
+
+	  `npm rebuild node-sass`
+2. In case , “npm install” fails with error
+
+   “ npm ERR! No compatible version found: gulp@4.0.0-alpha.2 “
+
+   Change gulp version in “mwc-nfv-hackathon/wizard/package.json” to 4.0.0
+
+ 
+## C. Install Postgresql Database
+
+1. sudo apt-get update
+2. sudo apt-get install postgresql postgresql-contrib
+	 
+## D. Configure Database settings
+
+1.Access a Postgres prompt
+
+    $ sudo -u postgres psql postgres
+               
+2.Change Password for "postgres" user
+          postgres=# \password
+          Enter new password:
+          Enter it again:
+          postgres=#
+                
+## E. Update username and password in the “database.ini” file located at ‘mwc-nfv-hackathon/backend/
+         [postgresql]
+         host=localhost
+         dbname=postgres
+         user=
+         password=
+         [vnf_onboarding]
+         dbname=vnf_onboarding_tool_db
+         host=localhost
+         user=
+         password=
+         [Details]
+         table=vnf_onboarding_tool_users 
+         **  if “user” in [vnf_onboarding] section different than default postgres user then user needs to **
+	    **be created manually**
+
+## F. Install Python requirements
+    **Install requirements**
+      pip install -r mwc-nfv-hackathon/req.txt
+               
+
+## G. Start Application 
+
+1. chmod +x  "mwc-nfv-hackathon/run_wizard.sh"
+2. sudo ./run_wizard.sh
+
+   Alternative method to deploy the application that is useful for developers
+
+## A. Start each component separately
+      **Backend**
+	
+	****Run service****
+
+	  `python backend.py`
+
+	****Test backend call****
+
+	  `curl -X POST http://localhost:5000/generate --header "Content-Type: application/json" -d '{"Kishor": 
+           "blueprints", "params": {"env_type": "OpenStack", "disk_size": "", "nic2_name": "nic2", "image_id": "993b6748-
+            f50f-40c6-86ba-071906865d52", "memory": "", "nic1_name": "nic1", "nic3_name": "nic3", "nic4_name": "nic4", 
+            "flavor_id": "8e6069a3-d8c6-4741-8e0d-6373b2ca38cc","scripts": {"create": create.sh}, 
+            "vnf_name": "Fortigate", "vnf_description": "Fortigate description", "cpu": ""}}' > out.zip`
+
+      **Frontend **
+
+	`cd wizard`
+
+	****Install requiremens****
+
+	 You need to have npm and nodejs installed on your computer.
+
+	****Install packages****
+
+	  `npm install`
+
+	  In case of problems you can try:
+
+	  `nodejs node_modules/node-sass/scripts/install.js`
+
+	  `npm rebuild node-sass`
+
+	****Run the wizard****
+
+	  `npm run serve`
+
+	  Wizard is ready on `http://localhost:3000/`
+
+
+# Tools Usage Instructions
+
+## 1. Browser Support 
+      a.Tools supports Google Chrome and Firefox browsers and is tested on following versions.
+        Crome Version 63.0.3239.132 (Official Build) (64-bit)
+        Firefox version 58.0.2 (64-bit)
+      b.Connect to tool through browser using 
+        http://<ip add of server where app is running>
+	
+## 3. Listed below are the usage details regarding  each page
+### A. Login Page
+       Enter Username and Password in corresponding inputs and press "Login" Button if 
+       user is already configured.If not press "Sign Up" to add user.
+### B. Sign Up Page
+       This page has four text inputs
+
+| Sr No | Input            | Type | Details               |
+|-------|------------------|------|-----------------------|
+| 1     | username         | Text | This has to be unique |
+| 2     | emailaddress     | Text | This has to be unique |
+| 3     | password         | Text | Text Input            |
+| 4     | confirm password | Text | Should be same as 3   |
+
+
+C. VNF Definition Page
+   1. Following inputs are mandatory on this page
+ 
+| Sr No | Input Name        | Input Type   | Details                                                                             |
+|-------|-------------------|--------------|-------------------------------------------------------------------------------------|
+| 1     | VIM Type          | Radio Button | Mandatory :VIM environment for which Blueprint will be generated. Default is vCloue |
+| 2     | Orchestrator Type | Drop Down    | Mandatory :Orchestrator for the blueprint                                           |
+| 3     | VNF Type          | Drop Down    | Mandatory:Function of VNF                                                           |
+| 4     | VNF Name          | Text Input   | VNF name to be used                                                                 |
+| 5     | VNF Description   | Text input   | Description of the VNF                                                              |
+| 6     | Image             | Text Input   | Unique Identifier of existing image in the target VIM                               |
+| 7     | Flavor            | Drop Down    | Mandatory: Applicable only for Openstack                                            |
+| 8     | Flavor Name       | Text Input   | Name for the custom flavor                                                          |
+| 9     | vCPU              | Slider       | No of CPUs for VNF VM                                                               |
+| 10    | RAM               | Drop Down    | RAM for VNF                                                                         |
+| 11    | Disk              | Text Input   | Disk Storage for VNF. Default is 10                                                 |  
+
+3. NICs Definition
+
+| Sr No | Input              | Input Type            | Details                                                                                       |
+|-------|--------------------|-----------------------|-----------------------------------------------------------------------------------------------|
+| 1     | Number of NICs     | DropDown              | No of NIC for VNF                                                                             |
+| 2     | Network Interfaces | Text Input & Dropdown | For this User has to provide Name for the NIC and against it select type of NIC from Dropdown |
+
+
+4. EPA Parameters Page
+
+
+
+| Sr No | Input Name          | Input Type   | Details                                       |
+|-------|---------------------|--------------|-----------------------------------------------|
+| 1     | Memory Reservation  | Radio Button | If checked it is mapped to Preferred Large    |
+| 2     | latency sensitivity | Radio Button | Check  this button to set Latency Sensitivity |
+| 3     | Numa Aware          | Radio Button | Check this button to set Numa Aware Attribute |
+| 4     | No of Numa Nodes    | Select input | Select no of numa nodes                       |
+
+Note: For Cloudify EPA Parameters page is disabled, since Cloudify does not support EPA Parameters.
+
+
+
+5. Upload Scripts Page
+ This page is to upload scripts which will be part of  Blueprint package.
+
+| Sr No | Input Name       | Input Type        | Details                                                             |
+|-------|------------------|-------------------|---------------------------------------------------------------------|
+| 1     | Create Script    | Text & File Input | This is a VNF create script. For OSM this is the only input needed. |
+| 2     | Configure Script | Text & File Input | This is the VNF Configuration script                                |
+| 3     | Delete Script    | Text & File Input | This is the VNF Deletion Script                                     |
+
+6. Summary Page
+This page summarizes all the inputs that user has provided. Here user can check and if needed can go back and alter
+if he wants to.
+
+7. Generate Page
+a.This page has a download button. Pressing this button would generate blueprint package and same will be downloaded locally. 
+b. There is a checkbox for git upload. Checking it will upload blueprint package to Git repository "https://github.com/vanlittle/VNF-Blueprint-Library"
