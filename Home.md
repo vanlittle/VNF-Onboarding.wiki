@@ -17,7 +17,7 @@ One of the greatest barriers to adoption of NFV today is the ability to bring in
          e.g. mkdir vnf_onboardding
 2. Navigate to that directory
 3. Execute command ‘git init’
-4. Execute command "git clone https://github.com/vanlittle/UploadBlueprints.git"
+4. Execute command "git clone https://github.com/vanlittle/VNF-Onboarding.git"
 5. Change directory to "VNF-Onboarding/" . Latest code should be available in "Gen\ 3"
 6. Copy "Gen\ 3" contents to a directory where application will be deployed.
 
