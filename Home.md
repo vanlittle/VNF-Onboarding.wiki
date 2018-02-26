@@ -265,7 +265,7 @@ b. There is a checkbox for git upload. Checking it will upload blueprint package
    
 5. Run Following command generate the tar.gz VNF package with the command:
 
-   ./devops/descriptor-packages/tools/generate_descriptor_pkg.sh -t nsd -N <VNF_NAME>_ns
+   ./devops/descriptor-packages/tools/generate_descriptor_pkg.sh -t nsd -N <VNF_NAME>_nsd
 
 # Architecture and Code Structure
 
