@@ -118,7 +118,9 @@ One of the greatest barriers to adoption of NFV today is the ability to bring in
 
 	  Wizard is ready on `http://localhost:3000/`
 
-# Git Configurations Instructions 
+# Configurations Instructions 
+
+## Git Configuration Steps
 Pre-requisites:
 1.	To use the gitupload functionality ensure both mwc-nfv-hackathon/backend/git_config.sh and mwc-nfv-hackathon/backend/git_upload.sh files have executable permissions.
 2.	Ensure the unzip is installed on the system
@@ -132,6 +134,11 @@ Update the config file - mwc-nfv-hackathon/backend/git_config.sh:
 3.	git_repository = repository name
 4.	URL=  full https URL of repository 
 5.	PUSH_URL = https://"$USER_NAME":"$PASSWORD"@github.com/<git path>
+
+## Configuration steps for Cloudify Flavors
+For Cloudify the Flavor to be deployed  needs the Flavor ID in the generated blueprint. The existing Flavor ID from 
+production lab needs to be configured in the file - /mwc-nfv-hackathon/wizards/src/app/config/flavors.json file.
+anually change this file to include Flavor ID from lab and restart the application.
 
 # Tools Usage Instructions
 
