@@ -214,7 +214,8 @@ C. VNF Definition Page
 | 3     | Numa Aware          | Radio Button | Check this button to set Numa Aware Attribute |
 | 4     | No of Numa Nodes    | Select input | Select no of numa nodes                       |
 
-Note: For Cloudify EPA Parameters page is disabled, since Cloudify does not support EPA Parameters.
+Note: EPA settings for Cloudify are disabled. Reason being that Cloudify blueprint schema doesn't have any placeholder for EPA parameters. For vCD, vCloud plugin of Cloudify  needs to be updated to support EPA Parameters. For OpenStack the EPA parameters are supposed to be part of the Flavor as Extra-Specs. So user will take care of this while creating the Flavor. 
+
 
 
 
