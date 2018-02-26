@@ -237,6 +237,36 @@ a.This page has a download button. Pressing this button would generate blueprint
 b. There is a checkbox for git upload. Checking it will upload blueprint package to Git repository "https://github.com/vanlittle/VNF-Blueprint-Library"
  To Create another blueprint , user will have to generate another flow by Clicking on "Crete New" Button.
 
+## Steps to generate OSM Blueprint package
+
+1. Clone the devops repo:
+
+   git clone https://osm.etsi.org/gerrit/osm/devops 
+   
+2. Run the following command to generate vnfd folder
+
+  ./devops/descriptor-packages/tools/generate_descriptor_pkg.sh -t vnfd --image <IMAGE_PATH> -c <VNF_NAME>
+  
+    A folder called <VNF_NAME>_vnfd will be created with all the files required for a VNF package.
+    Inside this folder , there will be a file <VNF_NAME>_vnfd.yaml which is a VNF descriptor file
+    Replace contents of this file with contents of  VNFD.yaml file generated using VNF Onboarding tool.
+	
+
+3. Run Following command generate the tar.gz VNF package with the command:
+   ./devops/descriptor-packages/tools/generate_descriptor_pkg.sh -t vnfd -N <VNF_NAME>_vnfd  
+   
+
+4. Run following command to generate nsd folder
+   ./devops/descriptor-packages/tools/generate_descriptor_pkg.sh -t nsd --image <IMAGE_PATH> -c <VNF_NAME>
+   
+   A folder called <VNF_NAME_nsd will be created with all the files  required.
+   Inside this folder , there will be a file <VNF_NAME>_nsd.yaml which is a NSD descriptor file
+   Replace contents of this file with contents of NSD.yaml generated using VNF Onboarding tool
+   
+5. Run Following command generate the tar.gz VNF package with the command:
+
+   ./devops/descriptor-packages/tools/generate_descriptor_pkg.sh -t nsd -N <VNF_NAME>_ns
+
 # Architecture and Code Structure
 
 ## Architecture:
