@@ -125,8 +125,11 @@ Pre-requisites:
 1.	To use the gitupload functionality ensure both mwc-nfv-hackathon/backend/git_config.sh and mwc-nfv-hackathon/backend/git_upload.sh files have executable permissions.
 2.	Ensure the unzip is installed on the system
 3.	Configure the git as below:
+
         $ git config --global user.name "amolbjadhav"
+
         $ git config --global user.email amolj@vmware.com
+
 
 Update the config file - mwc-nfv-hackathon/backend/git_config.sh: 
 1.	USER_NAME=user name to push the packages in git
@@ -139,11 +142,17 @@ Update the config file - mwc-nfv-hackathon/backend/git_config.sh:
 For Cloudify the Flavor to be deployed  needs the Flavor ID in the generated blueprint. The existing Flavor ID
 from production lab needs to be configured in the file - "/mwc-nfv-hackathon/wizards/src/app/config/flavors.json"
 file. Manually change this file to include Flavor ID from lab and restart the application.
+
 e.g.  {
+
   "dc1.1x2.20": "05a9e6d1-d29f-4e98-9eab-51c9a6beed44",
+
   "dc1.1x1.20": "8e6069a3-d8c6-4741-8e0d-6373b2ca38cc",
+
   "Custom ": "auto"
+
  }
+
 
 # Tools Usage Instructions
 
