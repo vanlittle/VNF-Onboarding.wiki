@@ -186,7 +186,7 @@ C. VNF Definition Page
 | 1     | VIM Type          | Radio Button | Mandatory :VIM environment for which Blueprint will be generated. Default is vCloue |
 | 2     | Orchestrator Type | Drop Down    | Mandatory :Orchestrator for the blueprint                                           |
 | 3     | VNF Type          | Drop Down    | Mandatory:Function of VNF                                                           |
-| 4     | VNF Name          | Text Input   | VNF name should not have space and special character.                                                                 |
+| 4     | VNF Name          | Text Input   | VNF name should must be one word with no space or special characters.                                                                |
 | 5     | VNF Description   | Text input   | Description of the VNF                                                              |
 | 6     | Image             | Text Input   | Unique Identifier of existing image in the target VIM                               |
 | 7     | Flavor            | Drop Down    | Mandatory: Applicable only for Openstack                                            |
