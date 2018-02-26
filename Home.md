@@ -133,7 +133,7 @@ Update the config file - mwc-nfv-hackathon/backend/git_config.sh:
 2.	PASSWORD=git password of the user
 3.	git_repository = repository name
 4.	URL=  full https URL of repository 
-5.	PUSH_URL = https://"$USER_NAME":"$PASSWORD"@github.com/<git path>
+5.	PUSH_URL = https://"$USER_NAME":"$PASSWORD"@github.com/\<git path\>
 
 ## Configuration steps for Flavors
 For Cloudify the Flavor to be deployed  needs the Flavor ID in the generated blueprint. The existing Flavor ID
