@@ -118,6 +118,20 @@ One of the greatest barriers to adoption of NFV today is the ability to bring in
 
 	  Wizard is ready on `http://localhost:3000/`
 
+# Git Configurations Instructions 
+Pre-requisites:
+1.	To use the gitupload functionality ensure both mwc-nfv-hackathon/backend/git_config.sh and mwc-nfv-hackathon/backend/git_upload.sh files have executable permissions.
+2.	Ensure the unzip is installed on the system
+3.	Configure the git as below:
+        $ git config --global user.name "amolbjadhav"
+        $ git config --global user.email amolj@vmware.com
+
+Update the config file - mwc-nfv-hackathon/backend/git_config.sh: 
+1.	USER_NAME=user name to push the packages in git
+2.	PASSWORD=git password of the user
+3.	git_repository = repository name
+4.	URL=  full https URL of repository 
+5.	PUSH_URL = https://"$USER_NAME":"$PASSWORD"@github.com/<git path>
 
 # Tools Usage Instructions
 
