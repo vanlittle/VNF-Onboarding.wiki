@@ -102,36 +102,16 @@ One of the greatest barriers to adoption of NFV today is the ability to bring in
 
 It would show the status as active (running) as below
 e.g.
- [postgresql]
-         host=localhost
-         dbname=postgres
-         user=
-         password=
-         [vnf_onboarding]
-         dbname=vnf_onboarding_tool_db
-         host=localhost
-         user=
-         password=
-         [Details]
-         table=vnf_onboarding_tool_users 
-         **  if “user” in [vnf_onboarding] section different than default postgres user then user needs to **
-	    **be created manually**
-  
 vmware@Ubuntu01:~/Gen3/mwc-nfv-hackathon/templates$ systemctl status VnfOnboardingTool.service
-â VnfOnboardingTool.service - VNF Onboarding Tool
-   Loaded: loaded (/etc/systemd/system/VnfOnboardingTool.service; enabled; vendor preset: enabled)
-   Active: active (running) since Tue 2018-04-03 23:03:29 PDT; 3h 18min ago
- Main PID: 933 (run_wizard.sh)
-    Tasks: 24
-   Memory: 356.1M
-      CPU: 20.494s
-   CGroup: /system.slice/VnfOnboardingTool.service
-           ââ 933 /bin/bash /usr/local/bin/run_wizard.sh
-           ââ1010 python backend.py
-           ââ1491 sudo -S npm run serve
-           ââ1492 npm
-           ââ1502 sh -c gulp serve
-           ââ1503 gulp serve
+VnfOnboardingTool.service - VNF Onboarding Tool
+Loaded: loaded (/etc/systemd/system/VnfOnboardingTool.service; enabled; vendor preset: enabled)
+**Active: active (running)** since Tue 2018-04-03 23:03:29 PDT; 3h 18min ago
+Main PID: 933 (run_wizard.sh)
+Tasks: 24
+Memory: 356.1M
+CPU: 20.494s
+      …
+ 
 ***
 
 
