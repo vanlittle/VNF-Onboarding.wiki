@@ -101,7 +101,22 @@ One of the greatest barriers to adoption of NFV today is the ability to bring in
    `systemctl status VnfOnboardingTool.service`
 
 It would show the status as active (running) as below
-e.g.  
+e.g.
+ [postgresql]
+         host=localhost
+         dbname=postgres
+         user=
+         password=
+         [vnf_onboarding]
+         dbname=vnf_onboarding_tool_db
+         host=localhost
+         user=
+         password=
+         [Details]
+         table=vnf_onboarding_tool_users 
+         **  if “user” in [vnf_onboarding] section different than default postgres user then user needs to **
+	    **be created manually**
+  
 vmware@Ubuntu01:~/Gen3/mwc-nfv-hackathon/templates$ systemctl status VnfOnboardingTool.service
 â VnfOnboardingTool.service - VNF Onboarding Tool
    Loaded: loaded (/etc/systemd/system/VnfOnboardingTool.service; enabled; vendor preset: enabled)
