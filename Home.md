@@ -80,8 +80,8 @@ One of the greatest barriers to adoption of NFV today is the ability to bring in
 ## H. Start application through Linux service
 ### Steps to Load and Run VNFOnboarding Tool service
 1. Open VnfOnboardingTool.service and verify WorkingDirectory path is not set and it should look like as below:
-     `[Service]`
-     `**WorkingDirectory=**`
+    [Service]
+    **WorkingDirectory=**
 
 2. Run the Create_VNFOnboardingService.sh script. It would load the run_wizard.sh and VnfOnboardingTool.service in appropriate directories and set the executable permissions.
 
@@ -102,15 +102,15 @@ One of the greatest barriers to adoption of NFV today is the ability to bring in
 
 It would show the status as active (running) as below
 e.g.  
-`vmware@Ubuntu01:~/Gen3/mwc-nfv-hackathon/backend$ systemctl status VnfOnboardingTool.service`
-`â VnfOnboardingTool.service`
-`Loaded: loaded (/etc/systemd/system/ VnfOnboardingTool.service; static; vendor preset: enabled)`
-`**Active: active (running)** since Thu 2018-03-22 02:49:31 PDT; 2s ago`
-`Main PID: 24166 (run_wizard.sh)`
-`Tasks: 2`
-`Memory: 22.5M`
-`CPU: 332ms`
-    `…`
+        vmware@Ubuntu01:~/Checkin/VNF-Onboarding/Gen 3$ systemctl status VnfOnboardingTool.service
+        â VnfOnboardingTool.service - VNF Onboarding Tool
+        Loaded: loaded (/etc/systemd/system/VnfOnboardingTool.service; enabled; vendor preset: enabled)
+        Active: active (running) since Tue 2018-04-03 23:03:29 PDT; 51min ago
+        Main PID: 933 (run_wizard.sh)
+        Tasks: 24
+        Memory: 414.2M
+        CPU: 16.245s
+          …
 
    Alternative method to deploy the application that is useful for developers
 
