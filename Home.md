@@ -80,9 +80,10 @@ One of the greatest barriers to adoption of NFV today is the ability to bring in
 ## H. Start application through Linux service
 ### Steps to Load and Run VNFOnboarding Tool service
 1. Open VnfOnboardingTool.service and verify WorkingDirectory path is not set and it should look like as below:
+```
     [Service]
-    **WorkingDirectory=**
-
+    WorkingDirectory=
+```
 2. Run the Create_VNFOnboardingService.sh script. It would load the run_wizard.sh and VnfOnboardingTool.service in appropriate directories and set the executable permissions.
 
 3. Set the environment path variable with the directory path upto directory mwc-nfv-hackathon of the source code.
@@ -102,6 +103,7 @@ One of the greatest barriers to adoption of NFV today is the ability to bring in
 
 It would show the status as active (running) as below
 e.g. 
+
 ```
  vmware@Ubuntu01:~/Gen3/mwc-nfv-hackathon/templates$ systemctl status VnfOnboardingTool.service
  VnfOnboardingTool.service - VNF Onboarding Tool
