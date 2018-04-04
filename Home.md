@@ -77,6 +77,40 @@ One of the greatest barriers to adoption of NFV today is the ability to bring in
 1. chmod +x  "mwc-nfv-hackathon/run_wizard.sh"
 2. sudo ./run_wizard.sh
 
+## H. Start application through Linux service
+### Steps to Load and Run VNFOnboarding Tool service
+1. Open VnfOnboardingTool.service and verify WorkingDirectory path is not set and it should look like as below:
+     [Service]
+     **WorkingDirectory=**
+
+2. Run the Create_VNFOnboardingService.sh script. It would load the run_wizard.sh and VnfOnboardingTool.service in appropriate directories and set the executable permissions.
+
+3. Set the environment path variable with the directory path upto directory mwc-nfv-hackathon of the source code.
+   e.g. If the source code directory structure is like 
+        /home/vmware/Gen3/mwc-nfv-hackathon
+        Set the path as 
+        PATH=$PATH:/home/vmware/Gen3
+           
+4. Start the service with command 
+   systemctl start VnfOnboardingTool.service
+
+5. Enable the service at boot time with following command
+   systemctl enable VnfOnboardingTool.service
+
+6. You may check the service status with command 
+   systemctl status VnfOnboardingTool.service
+
+It would show the status as active (running) as below
+e.g.  vmware@Ubuntu01:~/Gen3/mwc-nfv-hackathon/backend$ systemctl status VnfOnboardingTool.service
+      â VnfOnboardingTool.service
+      Loaded: loaded (/etc/systemd/system/ VnfOnboardingTool.service; static; vendor preset: enabled)
+      **Active: active (running)** since Thu 2018-03-22 02:49:31 PDT; 2s ago
+      Main PID: 24166 (run_wizard.sh)
+      Tasks: 2
+      Memory: 22.5M
+      CPU: 332ms
+        …
+
    Alternative method to deploy the application that is useful for developers
 
 ## A. Start each component separately
@@ -267,41 +301,6 @@ b. There is a checkbox for git upload. Checking it will upload blueprint package
 
    ./devops/descriptor-packages/tools/generate_descriptor_pkg.sh -t nsd -N <VNF_NAME>_nsd
 
-### Steps to Load and Run VNFOnboarding Tool service
-     1.	Open VnfOnboardingTool.service and verify WorkingDirectory path is not set and it should look like as below:
-
-     [Service]
-     WorkingDirectory=
-
-     2.	Run the Create_VNFOnboardingService.sh script. It would load the run_wizard.sh and VnfOnboardingTool.service 
-        in appropriate directories and set the executable permissions.
-
-     3.	Set the environment path variable with the directory path upto directory mwc-nfv-hackathon of the source code.
-        e.g. 
-            If the source code directory structure is like 
-            /home/vmware/Gen3/mwc-nfv-hackathon
-            Set the path as 
-            PATH=$PATH:/home/vmware/Gen3           
-     4.	Start the service with command 
-        systemctl start VnfOnboardingTool.service
-
-     5.	Enable the service at boot time with following command
-        systemctl enable VnfOnboardingTool.service
-
-     6.	You may check the service status with command 
-        systemctl status VnfOnboardingTool.service
-
-       It would show the status as active (running) as below
-       e.g. 
-       vmware@Ubuntu01:~/Gen3/mwc-nfv-hackathon/backend$ systemctl status VnfOnboardingTool.service
-       â VnfOnboardingTool.service
-       Loaded: loaded (/etc/systemd/system/ VnfOnboardingTool.service; static; vendor preset: enabled)
-       Active: active (running) since Thu 2018-03-22 02:49:31 PDT; 2s ago
-       Main PID: 24166 (run_wizard.sh)
-       Tasks: 2
-       Memory: 22.5M
-       CPU: 332ms
-         …
 
 # Architecture and Code Structure
 
