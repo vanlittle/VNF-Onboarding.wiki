@@ -101,7 +101,7 @@ One of the greatest barriers to adoption of NFV today is the ability to bring in
    `systemctl status VnfOnboardingTool.service`
 
 It would show the status as active (running) as below
-e.g.
+e.g. ```
  vmware@Ubuntu01:~/Gen3/mwc-nfv-hackathon/templates$ systemctl status VnfOnboardingTool.service
  VnfOnboardingTool.service - VNF Onboarding Tool
  Loaded: loaded (/etc/systemd/system/VnfOnboardingTool.service; enabled; vendor preset: enabled)
@@ -111,7 +111,7 @@ e.g.
  Memory: 356.1M
  CPU: 20.494s
        …
- 
+ ```
 ***
 
 
