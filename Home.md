@@ -102,15 +102,15 @@ One of the greatest barriers to adoption of NFV today is the ability to bring in
 
 It would show the status as active (running) as below
 e.g.  
->  vmware@Ubuntu01:~/Checkin/VNF-Onboarding/Gen 3$ systemctl status VnfOnboardingTool.service
->           â VnfOnboardingTool.service - VNF Onboarding Tool
->           Loaded: loaded (/etc/systemd/system/VnfOnboardingTool.service; enabled; vendor preset: enabled)
->           Active: active (running) since Tue 2018-04-03 23:03:29 PDT; 51min ago
->           Main PID: 933 (run_wizard.sh)
->           Tasks: 24
->           Memory: 414.2M
->           CPU: 16.245s
->             …
+> > vmware@Ubuntu01:~/Checkin/VNF-Onboarding/Gen 3$ systemctl status VnfOnboardingTool.service
+> >           â VnfOnboardingTool.service - VNF Onboarding Tool
+> >          Loaded: loaded (/etc/systemd/system/VnfOnboardingTool.service; enabled; vendor preset: enabled)
+> >          Active: active (running) since Tue 2018-04-03 23:03:29 PDT; 51min ago
+> >          Main PID: 933 (run_wizard.sh)
+> >         Tasks: 24
+> >          Memory: 414.2M
+> >          CPU: 16.245s
+> >            …
 ***
 
 
