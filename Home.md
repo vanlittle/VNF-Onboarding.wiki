@@ -101,15 +101,16 @@ One of the greatest barriers to adoption of NFV today is the ability to bring in
    `systemctl status VnfOnboardingTool.service`
 
 It would show the status as active (running) as below
-e.g.  `vmware@Ubuntu01:~/Gen3/mwc-nfv-hackathon/backend$ systemctl status VnfOnboardingTool.service`
-      `â VnfOnboardingTool.service`
-      `Loaded: loaded (/etc/systemd/system/ VnfOnboardingTool.service; static; vendor preset: enabled)`
-      `**Active: active (running)** since Thu 2018-03-22 02:49:31 PDT; 2s ago`
-      `Main PID: 24166 (run_wizard.sh)`
-      `Tasks: 2`
-      `Memory: 22.5M`
-      `CPU: 332ms`
-        `…`
+e.g.  
+`vmware@Ubuntu01:~/Gen3/mwc-nfv-hackathon/backend$ systemctl status VnfOnboardingTool.service`
+`â VnfOnboardingTool.service`
+`Loaded: loaded (/etc/systemd/system/ VnfOnboardingTool.service; static; vendor preset: enabled)`
+`**Active: active (running)** since Thu 2018-03-22 02:49:31 PDT; 2s ago`
+`Main PID: 24166 (run_wizard.sh)`
+`Tasks: 2`
+`Memory: 22.5M`
+`CPU: 332ms`
+    `…`
 
    Alternative method to deploy the application that is useful for developers
 
