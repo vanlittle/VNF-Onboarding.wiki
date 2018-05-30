@@ -233,6 +233,7 @@ This page has six inputs. Inputs on these page are VNF parameters.
 | 6     | Number Of VMs     | Text Input   | Number of VMs within a VNF                               |
        
 D.1. Network Configurations Page
+
 This page has details regarding networks VNF will be utilising
 
 | Sr No  | Input Name              | Input Type  |  Details                                |
@@ -244,6 +245,11 @@ This page has details regarding networks VNF will be utilising
 
 There would be those many network interaces as there are additional networks. Against each network interface following inputs need to be provided.
 
+|1  |Network Interface Name   | Text  | Name of the network interface  |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   
 3. NICs Definition
 
 | Sr No | Input              | Input Type            | Details                                                                                       |
