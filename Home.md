@@ -232,7 +232,7 @@ This page has six inputs. Inputs on these page are VNF parameters.
 | 5     | VNF Description   | Text input   | Description of the VNF                                                              |
 | 6     | Number Of VMs     | Text Input   | Number of VMs within a VNF                               |
        
-D.Network Configurations Page
+D.1. Network Configurations Page
 This page has details regarding networks VNF will be utilising
 
 | Sr No  | Input Name              | Input Type  |  Details                                |
@@ -240,8 +240,9 @@ This page has details regarding networks VNF will be utilising
 | 1      | Management Network      |    Text     | Name of the Management Network for VNF  |
 | 2      |  Create New             |    CheckBox | Checkbox indicates new network to be created in VIM. Leaving this unchecked means network exists in VIM  |
 | 3      | Management Network Type |  Selection  | This is a selection box. ELAN or ELINE  |
-| 4      | Additional Network      |  Text       | No of additional networks this VNF will be using. For each of these networks following inputs need to be provided.  |
+| 4      | Additional Networks      |  Text       | No of additional networks this VNF will be using.  |
 
+There would be those many network interaces as there are additional networks. Against each network interface following inputs need to be provided.
 
 3. NICs Definition
 
