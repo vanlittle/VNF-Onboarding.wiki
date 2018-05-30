@@ -219,7 +219,7 @@ e.g.  {
 | 4     | confirm password | Text | Should be same as 3   |
 
 
-C. VNF Definition Page
+### C. VNF Definition Page
 
 This page has six inputs. Inputs on these page are VNF parameters.
 
@@ -232,7 +232,7 @@ This page has six inputs. Inputs on these page are VNF parameters.
 | 5     | VNF Description   | Text input   | Description of the VNF                                                              |
 | 6     | Number Of VMs     | Text Input   | Number of VMs within a VNF                               |
        
-D.1. Network Configurations Page
+### D.1. Network Configurations Page
 
 This page has details regarding networks VNF will be utilising
 
@@ -255,7 +255,7 @@ D.2.
 | 4      |  Ethernet Connectivity    |  Selection  | This could be ELAN or ELINE  |
 
 
-E. VNF Configurations Page
+### E. VNF Configurations Page
 
 This page has following inputs related to VMs in a VNF. There would be as many collapsible windows appearing on the page
 as number of VMs within a VNF. Expanding each window would present following VM inputs
@@ -268,7 +268,7 @@ as number of VMs within a VNF. Expanding each window would present following VM 
 | 9     | vCPU              | Slider       | No of CPUs for VNF VM                            |                            | 10    | RAM               | Drop Down    | RAM for VNF                                     |    
 | 11    | Disk              | Text Input   | Disk Storage for VNF. Default is 10                | 
 
-F. NICs Definition
+### F. NICs Definition
 
 This page has following inputs related to Network Interfaces of  VMs in a VNF. There would be as many collapsible windows appearing on the page as number of VMs within a VNF. Expanding each window would present following VM inputs
 
@@ -280,7 +280,7 @@ This page has following inputs related to Network Interfaces of  VMs in a VNF. T
 | 2     | Network Name | Selection | Network to which NIC is connected. Dropdown will list networks entered on page 2 |
 | 3     | NIC Type     | Selection | Type of this NIC |
 
-G. EPA Parameters Page
+### G. EPA Parameters Page
 
 This page has following inputs related to EPA Parameters of  VMs in a VNF. There would be as many collapsible windows appearing on the page as number of VMs within a VNF. Expanding each window would present following VM inputs
 
@@ -297,7 +297,7 @@ Note: EPA settings for Cloudify are disabled. Reason being that Cloudify bluepri
 
 
 
-H. Upload Scripts Page
+### H. Upload Scripts Page
 
 This page has following inputs related to scripts for   VMs in a VNF. There would be as many collapsible windows appearing on the page as number of VMs within a VNF. Expanding each window would present following VM inputs
 
@@ -308,12 +308,12 @@ This page has following inputs related to scripts for   VMs in a VNF. There woul
 | 2     | Configure Script | Text & File Input | This is the VNF Configuration script                                |
 | 3     | Delete Script    | Text & File Input | This is the VNF Deletion Script                                     |
 
-I. Summary Page
+### I. Summary Page
 
 This page summarizes all the inputs that user has provided. Here user can check and if needed can go back and alter
 if he wants to.
 
-J. Generate Page
+### J. Generate Page
 
 a.This page has a download button. Pressing this button would generate blueprint package and same will be downloaded locally. 
 b. There is a checkbox for git upload. Checking it will upload blueprint package to Git repository "https://github.com/vanlittle/VNF-Blueprint-Library"
