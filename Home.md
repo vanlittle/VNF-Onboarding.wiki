@@ -245,6 +245,19 @@ This page has details regarding networks VNF will be utilising
 
 There would be those many network interaces as there are additional networks. Against each network interface following inputs need to be provided.
 
+D.2.
+| Sr No  | Input Name  | Input Type  | Details  |
+|---|---|---|---|
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+| Sr No  | Input Name  | Input Type  | Details  |
+| 1      | Network Interface Name  |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   
 |1  |Network Interface Name   | Text  | Name of the network interface  |
 |   |   |   |   |
 |   |   |   |   |
