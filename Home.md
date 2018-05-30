@@ -233,9 +233,10 @@ This page has six inputs. Inputs on these page are VNF parameters.
 | 6     | Number Of VMs     | Text Input   | Number of VMs within a VNF                               |
        
 D.Network Configurations Page
-| Sr No  | Input Name  | Input Type  |  Details |
-|------- |------------ |-------------|----------|
-| 1  |   |   |   |
+
+| Sr No  | Input Name          | Input Type  |  Details                         |
+|------- |-------------------- |-------------|----------------------------------|
+| 1      | Management Network  |    Text     | Name of the Management Network   |
 |   |   |   |   |
 |   |   |   |   |
 |   |   |   |   |
