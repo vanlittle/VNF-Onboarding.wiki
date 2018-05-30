@@ -280,7 +280,7 @@ This page has following inputs related to Network Interfaces of  VMs in a VNF. T
 | 2     | Network Name | Selection | Network to which NIC is connected. Dropdown will list networks entered on page 2 |
 | 3     | NIC Type     | Selection | Type of this NIC |
 
-G.EPA Parameters Page
+G. EPA Parameters Page
 
 This page has following inputs related to EPA Parameters of  VMs in a VNF. There would be as many collapsible windows appearing on the page as number of VMs within a VNF. Expanding each window would present following VM inputs
 
@@ -309,10 +309,12 @@ This page has following inputs related to scripts for   VMs in a VNF. There woul
 | 3     | Delete Script    | Text & File Input | This is the VNF Deletion Script                                     |
 
 I. Summary Page
+
 This page summarizes all the inputs that user has provided. Here user can check and if needed can go back and alter
 if he wants to.
 
 J. Generate Page
+
 a.This page has a download button. Pressing this button would generate blueprint package and same will be downloaded locally. 
 b. There is a checkbox for git upload. Checking it will upload blueprint package to Git repository "https://github.com/vanlittle/VNF-Blueprint-Library"
  To Create another blueprint , user will have to generate another flow by Clicking on "Crete New" Button.
