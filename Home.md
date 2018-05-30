@@ -220,8 +220,9 @@ e.g.  {
 
 
 C. VNF Definition Page
-   1. Following inputs are mandatory on this page
- 
+
+This page has six inputs. Inputs on these page are VNF parameters.
+
 | Sr No | Input Name        | Input Type   | Details                                                                             |
 |-------|-------------------|--------------|-------------------------------------------------------------------------------------|
 | 1     | VIM Type          | Radio Button | Mandatory :VIM environment for which Blueprint will be generated. Default is vCloue |
@@ -229,12 +230,17 @@ C. VNF Definition Page
 | 3     | VNF Type          | Drop Down    | Mandatory:Function of VNF                                                           |
 | 4     | VNF Name          | Text Input   | VNF name should must be one word with no space or special characters.                                                                |
 | 5     | VNF Description   | Text input   | Description of the VNF                                                              |
-| 6     | Image             | Text Input   | Unique Identifier of existing image in the target VIM                               |
-| 7     | Flavor            | Drop Down    | Mandatory: Applicable only for Openstack                                            |
-| 8     | Flavor Name       | Text Input   | Name for the custom flavor                                                          |
-| 9     | vCPU              | Slider       | No of CPUs for VNF VM                                                               |
-| 10    | RAM               | Drop Down    | RAM for VNF                                                                         |
-| 11    | Disk              | Text Input   | Disk Storage for VNF. Default is 10                                                 |  
+| 6     | Number Of VMs     | Text Input   | Number of VMs within a VNF                               |
+       
+D.Network Configurations Page
+| Sr No  | Input Name  | Input Type  |  Details |
+|------- |------------ |-------------|----------|
+| 1  |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+|   |   |   |   |
+
 
 3. NICs Definition
 
