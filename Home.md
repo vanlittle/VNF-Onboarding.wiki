@@ -246,23 +246,14 @@ This page has details regarding networks VNF will be utilising
 There would be those many network interaces as there are additional networks. Against each network interface following inputs need to be provided.
 
 D.2.
-| Sr No  | Input Name  | Input Type  | Details  |
-|---|---|---|---|
-|   |   |   |   |
-|   |   |   |   |
-|   |   |   |   |
-|   |   |   |   |
-|   |   |   |   |
-| Sr No  | Input Name  | Input Type  | Details  |
-| 1      | Network Interface Name  |   |   |
-|   |   |   |   |
-|   |   |   |   |
-|   |   |   |   
-|1  |Network Interface Name   | Text  | Name of the network interface  |
-|   |   |   |   |
-|   |   |   |   |
-|   |   |   |   |
-|   |   |   |   
+
+| Sr No  | Input Name                | Input Type  | Details  |
+|--------|---------------------------|-------------|----------|
+| 1      | Network Interface Name    |  Text       | Name of the network interface   |
+| 2      |  Create New               |  Checkbox   | Checking this box means new network will be created in target  |
+| 3      |   Network Type            |  Selection  | Type could be EXTERNAL or INTERNAL |
+| 4      |  Ethernet Connectivity    |  Selection  | This could be ELAN or ELINE  |
+
 3. NICs Definition
 
 | Sr No | Input              | Input Type            | Details                                                                                       |
