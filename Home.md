@@ -234,12 +234,12 @@ This page has six inputs. Inputs on these page are VNF parameters.
        
 D.Network Configurations Page
 
-| Sr No  | Input Name          | Input Type  |  Details                         |
-|------- |-------------------- |-------------|----------------------------------|
-| 1      | Management Network  |    Text     | Name of the Management Network   |
-|   |   |   |   |
-|   |   |   |   |
-|   |   |   |   |
+| Sr No  | Input Name              | Input Type  |  Details                                |
+|------- |------------------------ |-------------|-----------------------------------------|
+| 1      | Management Network      |    Text     | Name of the Management Network for VNF  |
+| 2      |  Create New             |    CheckBox | Checkbox indicates new network to be created in VIM. Leaving this unchecked means network exists in VIM  |
+| 3      | Management Network Type |  Selection  | This is a selection box. ELAN or ELINE  |
+| 4      | Additional Network      |  Text       | No of additional networks this VNF will be using  |
 |   |   |   |   |
 
 
