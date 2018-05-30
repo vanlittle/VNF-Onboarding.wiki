@@ -259,12 +259,11 @@ E. VNF Configurations Page
 This page has following inputs related to VMs in a VNF
 
 | Sr No | Input Name        | Input Type   | Details                                          |
-|---------------------------------------------------------------------------------------------| 
+|-------|-------------------|--------------|--------------------------------------------------| 
 | 6     | Image             | Text         | Mandatory: Valid Image that exists in the target |
-| 7     | Flavor            | Drop Down    | Mandatory: Applicable only for Openstack         | |                                  |
-| 8     | Flavor Name       | Text Input   | Name for the custom flavor                       |  |                                 |
-| 9     | vCPU              | Slider       | No of CPUs for VNF VM                            |                            |                                 |
-| 10    | RAM               | Drop Down    | RAM for VNF                                     |    |                                 |
+| 7     | Flavor            | Drop Down    | Mandatory: Applicable only for Openstack         | 
+| 8     | Flavor Name       | Text Input   | Name for the custom flavor                       |  
+| 9     | vCPU              | Slider       | No of CPUs for VNF VM                            |                            | 10    | RAM               | Drop Down    | RAM for VNF                                     |    
 | 11    | Disk              | Text Input   | Disk Storage for VNF. Default is 10                | 
 
 3. NICs Definition
