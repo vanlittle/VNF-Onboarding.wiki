@@ -256,7 +256,9 @@ D.2.
 
 
 E. VNF Configurations Page
-This page has following inputs related to VMs in a VNF
+
+This page has following inputs related to VMs in a VNF. There would be as many collapsible windows appearing on the page
+as number of VMs within a VNF. Expanding each window would present following VM inputs
 
 | Sr No | Input Name        | Input Type   | Details                                          |
 |-------|-------------------|--------------|--------------------------------------------------| 
