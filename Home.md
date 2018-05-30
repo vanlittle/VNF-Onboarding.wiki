@@ -281,7 +281,7 @@ This page has following inputs related to Network Interfaces of  VMs in a VNF. T
 | 3     | NIC Type     | Selection | Type of this NIC |
 
 4. EPA Parameters Page
-
+This page has following inputs related to EPA Parameters of  VMs in a VNF. There would be as many collapsible windows appearing on the page as number of VMs within a VNF. Expanding each window would present following VM inputs
 
 
 | Sr No | Input Name          | Input Type   | Details                                       |
@@ -297,11 +297,12 @@ Note: EPA settings for Cloudify are disabled. Reason being that Cloudify bluepri
 
 
 5. Upload Scripts Page
- This page is to upload scripts which will be part of  Blueprint package.
+This page has following inputs related to scripts for   VMs in a VNF. There would be as many collapsible windows appearing on the page as number of VMs within a VNF. Expanding each window would present following VM inputs
+
 
 | Sr No | Input Name       | Input Type        | Details                                                             |
 |-------|------------------|-------------------|---------------------------------------------------------------------|
-| 1     | Create Script    | Text & File Input | This is a VNF create script. For OSM this is the only input needed. |
+| 1     | Create Script    | Text & File Input | This is a VNF create script. For OSM ,there would be single file against name 'cloud-init-file' |
 | 2     | Configure Script | Text & File Input | This is the VNF Configuration script                                |
 | 3     | Delete Script    | Text & File Input | This is the VNF Deletion Script                                     |
 
