@@ -268,13 +268,17 @@ as number of VMs within a VNF. Expanding each window would present following VM 
 | 9     | vCPU              | Slider       | No of CPUs for VNF VM                            |                            | 10    | RAM               | Drop Down    | RAM for VNF                                     |    
 | 11    | Disk              | Text Input   | Disk Storage for VNF. Default is 10                | 
 
-3. NICs Definition
+F. NICs Definition
+
+This page has following inputs related to Network Interfaces of  VMs in a VNF. There would be as many collapsible windows appearing on the page as number of VMs within a VNF. Expanding each window would present following VM inputs
+
+
 
 | Sr No | Input              | Input Type            | Details                                                                                       |
 |-------|--------------------|-----------------------|-----------------------------------------------------------------------------------------------|
-| 1     | Number of NICs     | DropDown              | No of NIC for VNF                                                                             |
-| 2     | Network Interfaces | Text Input & Dropdown | For this User has to provide Name for the NIC and against it select type of NIC from Dropdown |
-
+| 1     | Number of NICs     | DropDown              | No of NIC a VM. Maximum it could be 10.                                             |
+| 2     | Network Name | Selection | Network to which NIC is connected. Dropdown will list networks entered on page 2 |
+| 3     | NIC Type     | Selection | Type of this NIC |
 
 4. EPA Parameters Page
 
