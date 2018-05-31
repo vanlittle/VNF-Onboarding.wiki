@@ -225,7 +225,7 @@ This page has six inputs. Inputs on these page are VNF parameters.
 
 | Sr No | Input Name        | Input Type   | Details                                                                             |
 |-------|-------------------|--------------|-------------------------------------------------------------------------------------|
-| 1     | VIM Type          | Radio Button | Mandatory :VIM environment for which Blueprint will be generated. Default is vCloue |
+| 1     | VIM Type          | Radio Button | Mandatory :VIM environment for which Blueprint will be generated. Default is vCloud Director |
 | 2     | Orchestrator Type | Drop Down    | Mandatory :Orchestrator for the blueprint                                           |
 | 3     | VNF Type          | Drop Down    | Mandatory:Function of VNF                                                           |
 | 4     | VNF Name          | Text Input   | VNF name should must be one word with no space or special characters.                                                                |
@@ -304,7 +304,7 @@ This page has following inputs related to scripts for   VMs in a VNF. There woul
 
 | Sr No | Input Name       | Input Type        | Details                                                             |
 |-------|------------------|-------------------|---------------------------------------------------------------------|
-| 1     | Create Script    | Text & File Input | This is a VNF create script. For OSM ,there would be single file against name 'cloud-init-file' |
+| 1     | Create Script    | Text & File Input | This is a VNF create script. For OSM , this is the only script to be uploaded. |
 | 2     | Configure Script | Text & File Input | This is the VNF Configuration script                                |
 | 3     | Delete Script    | Text & File Input | This is the VNF Deletion Script                                     |
 
